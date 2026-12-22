@@ -2,7 +2,7 @@
   <img src="https://fonts.gstatic.com/s/e/noto3demoji/latest/1fae0/512.png" alt="🫠" width="100" height="100">
   <h1>Google Emoji 3D 🎨</h1>
   <p>
-    <a href="https://github.com/junksidetm/Google-Emoji-3D"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
+    <a href="https://github.com/mrdarksidetm/Google-Emoji-3D"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
     <a href="https://codeberg.org/mrdarksidetm/Google-Emoji-3D"><img src="https://img.shields.io/badge/Codeberg-Mirror-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg Mirror" /></a>
     <a href="https://gitlab.com/mrdarksidetm/Google-Emoji-3D"><img src="https://img.shields.io/badge/GitLab-Mirror-fc6d26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab Mirror" /></a>
   </p>
@@ -15,8 +15,8 @@ Just as Apple (iOS), Samsung, WhatsApp, and Facebook apply custom visual styling
 All assets are fetched, categorized, and compiled entirely in **GitHub Actions cloud runners**, meaning **zero disk bloat or heavy RAM usage on local machines**.
 
 <div align="center">
-  <a href="https://github.com/junksidetm/Google-Emoji-3D/releases/download/v1.1.1/GoogleEmoji3D.ttf/">
-    <img src="https://raw.githubusercontent.com/junksidetm/assests/d8774837b8c8658389ea37193a77a9a100414bc5/Images/badges/SVG%20-%20Version/Download-File%20Badge.svg" alt="Download file badge" width="200">
+  <a href="https://github.com/mrdarksidetm/Google-Emoji-3D/releases/download/v1.1.1/GoogleEmoji3D.ttf/">
+    <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/d8774837b8c8658389ea37193a77a9a100414bc5/Images/badges/SVG%20-%20Version/Download-File%20Badge.svg" alt="Download file badge" width="200">
   </a>
 </div>
 
@@ -37,7 +37,7 @@ All assets are fetched, categorized, and compiled entirely in **GitHub Actions c
   - Native Android `CBDT`/`CBLC` Color Bitmap Data and Location tables preserving official `NotoColorEmoji` metrics.
   - Unicode `cmap` Format 12 (32-bit UCS-4) mapping all standard emoji codepoints.
   - OpenType `GSUB` Ligature Substitution (LookupType 4) for multi-codepoint ZWJ sequences.
-- **Rootless Gboard & Instaprime Integration:** Works seamlessly with Instaprime and the **Custom Emoji Font (.ttf)** feature in [junksidetm/Gboard-patches](https://github.com/junksidetm/Gboard-patches) without requiring root, Magisk, or system partition modifications!
+- **Rootless Gboard & Instaprime Integration:** Works seamlessly with Instaprime and the **Custom Emoji Font (.ttf)** feature in [mrdarksidetm/Gboard-patches](https://github.com/mrdarksidetm/Gboard-patches) without requiring root, Magisk, or system partition modifications!
 
 ## 📂 Category Breakdown
 
@@ -59,7 +59,7 @@ All emojis in `Google Emoji 3D` are indexed with their original Unicode proposal
 
 You can load `GoogleEmoji3D.ttf` directly into Gboard on any Android device using our custom Morphe patch:
 
-1. **Download Font:** Grab `GoogleEmoji3D.ttf` from the [Latest Releases](https://github.com/junksidetm/assests/latest).
+1. **Download Font:** Grab `GoogleEmoji3D.ttf` from the [Latest Releases](https://github.com/mrdarksidetm/assests/latest).
 2. **Open Gboard Settings:** Navigate to **Gboard Patches** > **Custom Emoji Font (.ttf)**.
 3. **Select Font:**
    - Tap **Enable Custom Emoji Font**.
@@ -106,13 +106,13 @@ Google-Emoji-3D/
 
 ## 📜 Credits & Attribution
 
-- **Project Creator & Maintainer:** [@junksidetm](https://github.com/junksidetm) — Font compilation engine, GitHub Actions build system, categorization, and Gboard integration.
+- **Project Creator & Maintainer:** [@mrdarksidetm](https://github.com/mrdarksidetm) — Font compilation engine, GitHub Actions build system, categorization, and Gboard integration.
 - **Original 3D Artwork & Assets:** [Google LLC](https://github.com/googlefonts/noto-emoji) — Designed by the Google Noto Emoji team.
 - **Data Source:** [Google Fonts Noto Emoji Files](https://googlefonts.github.io/noto-emoji-files/).
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/Google-Emoji-3D](https://github.com/junksidetm/Google-Emoji-3D)
+- **Main (GitHub)**: [github.com/mrdarksidetm/Google-Emoji-3D](https://github.com/mrdarksidetm/Google-Emoji-3D)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/Google-Emoji-3D](https://codeberg.org/mrdarksidetm/Google-Emoji-3D)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/Google-Emoji-3D](https://gitlab.com/mrdarksidetm/Google-Emoji-3D)
 
@@ -126,8 +126,8 @@ The underlying Google 3D Emoji designs and assets are licensed by Google under t
 ---
 
 <div align="center">
-<a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
+<a href="https://github.com/mrdarksidetm/mrdarksidetm.github.io">
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.

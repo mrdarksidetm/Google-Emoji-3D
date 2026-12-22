@@ -135,8 +135,8 @@ jobs:
           NEW_TAG: ${{ steps.upstream_check.outputs.new_tag }}
           NEW_VERSION: ${{ steps.upstream_check.outputs.new_version }}
         run: |
-          git config --local user.name "junksidetm"
-          git config --local user.email "331540275+junksidetm@users.noreply.github.com"
+          git config --local user.name "mrdarksidetm"
+          git config --local user.email "ajukr99901@gmail.com"
           git add VERSION Version.md .upstream_state.json data/categories_manifest.json data/emojis_metadata.json
           git commit -m "release: $NEW_TAG - autonomous Google 3D emoji sync [skip ci]" || echo "No changes to commit"
           git tag -a "$NEW_TAG" -m "Google Emoji 3D $NEW_TAG release"
